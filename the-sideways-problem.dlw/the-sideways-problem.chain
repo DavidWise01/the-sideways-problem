@@ -1,9 +1,9 @@
 ROOT0-DLW-CHAIN-v1
 index : 1102
 slug  : the-sideways-problem
-seal  : 1e4e9eb78c3d4007bd41abff2524affd6f784fc9995bf94729f2c91d3cf1e201
-prev  : 1d0bfe44a61e6d74418fb10164dc57fce82dc072c42361476cae3d5de503ca8b
-link  : 4375d7cd6b2b8dd7c1c67d0922ff374603bc3c6a641f8aa0466dc9f2b0be20ee
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+seal  : 46b937d0ccc7ee8fb01e6eb5fb4ae9b7e4091ef96373634134ba2a4de7319f67
+prev  : 48a589c547d94836bda20c10ef30f9c22d780e77f92c34d4b3f2b0bcbcb8c47a
+link  : 7b00210851b77bc45fca947b14928f77a64ec28fc70748b4dde886d53f8aedda
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
